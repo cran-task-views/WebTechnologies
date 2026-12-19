@@ -480,6 +480,9 @@ The following packages provide an interface to its associated service, unless no
 - *Discourse*:
   `r github("sckott/discgolf")`
   provides an interface to an instance of Discourse, not to the Discourse site itself.
+- *YouTube*:
+  `r pkg("tuber")` reads videos, channels, playlists, comments and captions
+  through the YouTube Data API, and uploads and updates videos with OAuth.
 
 ### Survey, Questionnaire, and Data Capture Tools
 
@@ -521,6 +524,8 @@ The following packages interface with *online services* that facilitate web anal
     `r pkg("googleAnalyticsR")`
   - *Google Trends*:
     `r pkg("gtrendsR")`
+  - *YouTube Analytics*:
+    `r pkg("tubern")` reports channel and video metrics from the YouTube Analytics and Reporting APIs.
   <!-- - *Google Marketing Platform*: `r github("WillemPaling/RDoubleClick")`  -->
 -  *Azure*
   - *Application Insights*:
@@ -706,6 +711,8 @@ Please see the *`r view("ReproducibleResearch")`* CRAN Task View for more tools 
 - `r pkg("urlshorteneR")` offers URL expansion and analysis for Bit.ly, Goo.gl, and is.gd.
   `r pkg("longurl")` uses the longurl.org API to provide similar functionality.
 - `r github("hrbrmstr/gdns")` provides access to Google's secure HTTP-based DNS resolution service.
+- `r pkg("rdomains")` classifies the content hosted by a domain from blocklists,
+  archived directories such as 'DMOZ' and 'Shallalist', a text model, or LLM APIs.
 
 ### Additional tools for internet communication
 
@@ -751,6 +758,8 @@ For specialized situations, the following resources may be useful:
 ### Security
 
 - `r github("hrbrmstr/securitytxt")` identifies and parses web Security policy files.
+- `r pkg("virustotal")` submits files, URLs, domains and IP addresses to the 'VirusTotal' API
+  and retrieves its malware and reputation reports.
 
 ## 5. Resources
 
