@@ -606,6 +606,11 @@ Please see the *`r view("ReproducibleResearch")`* CRAN Task View for more tools 
   or *Open-source Project for a Network Data Access Protocol*.
   Allows user to swap out the base URL to use any ERDDAP instance.
 
+- *Global health indicators*:
+  `r pkg("DSIR")` retrieves data from the WHO Global Health Observatory,
+  WHO Global Health Estimates and the United Nations Sustainable Development
+  Goals database via their public APIs.
+
 - `r pkg("duckduckr")` is an R interface to [DuckDuckGo](https://duckduckgo.com/)
 
 ## 3. [Frameworks for building web-based R applications]{#frameworks}
