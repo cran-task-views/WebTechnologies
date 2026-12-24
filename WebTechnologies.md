@@ -414,6 +414,8 @@ This list describes online services.  For a more complete treatment of the topic
   Yahoo Developers network geolocation APIs, and
   `r github("hrbrmstr/ipapi")` can be used to geolocate IPv4/6 addresses and/or domain names
   using the <http://ip-api.com/> API.
+  `r pkg("internetdata")` looks up the location and network of IP addresses, autonomous systems and domains
+  using the [InternetData](https://internetdata.io/?utm_source=cran-task-view&utm_medium=referral&utm_campaign=listing) API.
   `r pkg("opencage")` provides access to to the 'OpenCage' geocoding service.
   `r pkg("nominatimlite")` and
   `r github("hrbrmstr/nominatim")` connect to the
